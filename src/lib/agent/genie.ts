@@ -599,7 +599,7 @@ async function runGroq(
   const apiKey = process.env.GROQ_API_KEY?.trim();
   if (!apiKey) throw new Error("GROQ_API_KEY not configured");
 
-  const model = process.env.GROQ_MODEL?.trim() || "llama-3.1-8b-instant";
+  const model = process.env.GROQ_MODEL?.trim() || "allam-2-7b";
   const systemText = extraSystemNote
     ? `${buildSystemPrompt(user)}\n\n${extraSystemNote}`
     : buildSystemPrompt(user);
