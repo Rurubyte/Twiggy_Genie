@@ -567,7 +567,7 @@ export function TwiggyGenieApp() {
       <div className="min-h-screen grid grid-cols-1 lg:grid-cols-[1.08fr_1fr] bg-[#0B0B0D]">
         <div className="relative hidden lg:flex flex-col justify-end overflow-hidden border-r border-white/[0.08] bg-[#131316]">
           <FoodPhoto
-            src="/images/food/north-indian-jain.webp"
+            src="/images/food/north-indian-jain.png"
             alt="Paneer makhani with buttered roti and basmati rice"
             label="Obsidian Hospitality"
             className="absolute inset-0 h-full w-full"

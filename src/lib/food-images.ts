@@ -8,16 +8,16 @@ export type FoodImageAsset = {
 };
 
 const ASSETS = {
-  northVeg: { src: "/images/food/north-indian-jain.webp", alt: "Paneer makhani with roti and basmati rice", label: "North Indian" },
-  southVeg: { src: "/images/food/south-indian-jain.webp", alt: "Plain South Indian dosa with chutney and sambar", label: "South Indian" },
-  chineseVeg: { src: "/images/food/chinese-veg.webp", alt: "Vegetarian hakka noodles with tofu and peppers", label: "Chinese" },
-  pizzaVeg: { src: "/images/food/pizza-italian-veg.webp", alt: "Wood-fired Margherita pizza with fresh basil", label: "Italian" },
-  cafeVeg: { src: "/images/food/cafe-dessert.webp", alt: "Dark chocolate molten cake and espresso", label: "Cafe & Dessert" },
-  biryaniVeg: { src: "/images/food/biryani-veg.webp", alt: "Vegetarian paneer dum biryani with raita", label: "Veg Biryani" },
-  eggCurry: { src: "/images/food/egg-special.webp", alt: "Spiced masala egg curry with flatbread", label: "Egg Special" },
-  northNonVeg: { src: "/images/food/north-indian-nonveg.webp", alt: "Butter chicken curry with butter naan", label: "North Indian" },
-  biryaniNonVeg: { src: "/images/food/biryani-nonveg.webp", alt: "Hyderabadi chicken dum biryani with raita", label: "Biryani" },
-  coastalNonVeg: { src: "/images/food/coastal-seafood.webp", alt: "Coastal grilled prawns in golden coconut curry", label: "Coastal" },
+  northVeg: { src: "/images/food/north-indian-jain.png", alt: "Paneer makhani with roti and basmati rice", label: "North Indian" },
+  southVeg: { src: "/images/food/south-indian-jain.png", alt: "Plain South Indian dosa with chutney and sambar", label: "South Indian" },
+  chineseVeg: { src: "/images/food/chinese-veg.png", alt: "Vegetarian hakka noodles with tofu and peppers", label: "Chinese" },
+  pizzaVeg: { src: "/images/food/pizza-italian-veg.png", alt: "Wood-fired Margherita pizza with fresh basil", label: "Italian" },
+  cafeVeg: { src: "/images/food/cafe-dessert.png", alt: "Dark chocolate molten cake and espresso", label: "Cafe & Dessert" },
+  biryaniVeg: { src: "/images/food/biryani-veg.png", alt: "Vegetarian paneer dum biryani with raita", label: "Veg Biryani" },
+  eggCurry: { src: "/images/food/egg-special.png", alt: "Spiced masala egg curry with flatbread", label: "Egg Special" },
+  northNonVeg: { src: "/images/food/north-indian-nonveg.png", alt: "Butter chicken curry with butter naan", label: "North Indian" },
+  biryaniNonVeg: { src: "/images/food/biryani-nonveg.png", alt: "Hyderabadi chicken dum biryani with raita", label: "Biryani" },
+  coastalNonVeg: { src: "/images/food/coastal-seafood.png", alt: "Coastal grilled prawns in golden coconut curry", label: "Coastal" },
 } satisfies Record<string, FoodImageAsset>;
 
 export function getDishImage(
